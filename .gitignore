@@ -1,0 +1,9 @@
+node_modules
+.env
+prisma_error.txt
+check-db.js
+test-apis.js
+dist
+build
+.DS_Store
+*.log
