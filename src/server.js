@@ -7,7 +7,7 @@ const whitelistMiddleware = require('./middleware/whitelist');
 const app = express();
 
 // Trust proxy if behind a load balancer (important for rate limiting and IP whitelisting)
-app.set('trust proxy', true);
+app.set('trust proxy', 1);
 
 // Global Middlewares
 app.use(cors());
